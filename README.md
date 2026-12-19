@@ -28,3 +28,7 @@ A minimal Art-Net lighting desk built with Flutter: one fader per DMX channel (1
 - `tool/render_assets_test.dart` – renders the app icon and the screenshot (`flutter test tool/render_assets_test.dart`, output in `build/assets/`).
 - `.github/workflows/release.yml` – every push to `main` builds macOS and Windows and publishes a GitHub release `v0.1.<run number>`.
 - macOS needs the `network.client`/`network.server` sandbox entitlements (already set).
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
