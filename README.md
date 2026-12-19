@@ -12,7 +12,7 @@ A minimal Art-Net lighting desk built with Flutter: one fader per DMX channel (1
 
 - Selectable universe (0–32767), network interface and target IP (broadcast or unicast)
 - Sends ArtDmx over UDP (port 6454) at 30 Hz
-- Double-click a fader to reset it to 0
+- Double-click a fader to reset it to 0; the **Reset** button sets all faders to 0
 - macOS and Windows builds (the code is plain `dart:io`, so Linux should work too)
 
 > A browser-only / GitHub Pages version is not possible, because browsers cannot send UDP.

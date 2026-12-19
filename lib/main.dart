@@ -142,9 +142,9 @@ class _MixerPageState extends State<MixerPage> {
       appBar: AppBar(
         title: const Text('ArtNet Mixer'),
         actions: [
-          IconButton(
-            tooltip: 'All faders to 0',
-            icon: const Icon(Icons.power_settings_new),
+          TextButton.icon(
+            icon: const Icon(Icons.restart_alt),
+            label: const Text('Reset'),
             onPressed: () {
               data.fillRange(0, 512, 0);
               values.value++;
