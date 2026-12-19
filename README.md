@@ -1,10 +1,10 @@
-# FaderNet – Art-Net fader desk
+# ArtNet Mixer
 
-<p align="center"><img src="docs/img/icon.png" width="120" alt="FaderNet icon"></p>
+<p align="center"><img src="docs/img/icon.png" width="120" alt="ArtNet Mixer icon"></p>
 
 A minimal Art-Net lighting desk built with Flutter: one fader per DMX channel (1–512).
 
-![FaderNet screenshot](docs/img/screenshot.png)
+![ArtNet Mixer screenshot](docs/img/screenshot.png)
 
 **Website:** https://oliverbyte.github.io/artnet-mixer/ · **Downloads:** [Releases](https://github.com/oliverbyte/artnet-mixer/releases/latest)
 

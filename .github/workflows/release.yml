@@ -21,9 +21,9 @@ jobs:
       - run: flutter analyze
       - run: flutter build macos --release
       - name: Package
-        run: ditto -c -k --keepParent build/macos/Build/Products/Release/FaderNet.app FaderNet-macOS.zip
+        run: ditto -c -k --keepParent build/macos/Build/Products/Release/"ArtNet Mixer.app" ArtNet-Mixer-macOS.zip
       - uses: actions/upload-artifact@v4
-        with: { name: macos, path: FaderNet-macOS.zip }
+        with: { name: macos, path: ArtNet-Mixer-macOS.zip }
 
   build-windows:
     runs-on: windows-latest
@@ -36,9 +36,9 @@ jobs:
       - run: flutter build windows --release
       - name: Package
         shell: pwsh
-        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath FaderNet-Windows.zip
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath ArtNet-Mixer-Windows.zip
       - uses: actions/upload-artifact@v4
-        with: { name: windows, path: FaderNet-Windows.zip }
+        with: { name: windows, path: ArtNet-Mixer-Windows.zip }
 
   release:
     needs: [build-macos, build-windows]
@@ -52,4 +52,4 @@ jobs:
         run: |
           TAG="v0.1.${{ github.run_number }}"
           gh release create "$TAG" dist/* --repo "${{ github.repository }}" \
-            --target "${{ github.sha }}" --title "FaderNet $TAG" --generate-notes
+            --target "${{ github.sha }}" --title "ArtNet Mixer $TAG" --generate-notes

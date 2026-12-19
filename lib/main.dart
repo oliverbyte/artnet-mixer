@@ -57,7 +57,7 @@ class MixerApp extends StatelessWidget {
   const MixerApp({super.key});
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'FaderNet',
+        title: 'ArtNet Mixer',
         debugShowCheckedModeBanner: false,
         theme: ThemeData.dark(useMaterial3: true)
             .copyWith(colorScheme: ColorScheme.dark(primary: Colors.amber)),
@@ -140,7 +140,7 @@ class _MixerPageState extends State<MixerPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('FaderNet · Art-Net Fader Desk'),
+        title: const Text('ArtNet Mixer'),
         actions: [
           IconButton(
             tooltip: 'All faders to 0',
